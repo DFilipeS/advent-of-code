@@ -2,5 +2,14 @@
   "rust-analyzer.linkedProjects": [
     "2015/Rust/Cargo.toml",
     "2026/Rust/Cargo.toml"
-  ]
+  ],
+  "nix.enableLanguageServer": true,
+  "nix.serverPath": "nixd",
+  "nix.serverSettings": {
+    "nixd": {
+      "formatting": {
+        "command": ["nixfmt"]
+      }
+    }
+  }
 }

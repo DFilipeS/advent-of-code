@@ -28,6 +28,8 @@
               clippy
               rustfmt
               rust-analyzer
+              nixd
+              nixfmt
             ];
             RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
           };
