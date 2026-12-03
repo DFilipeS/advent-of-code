@@ -28,6 +28,7 @@
               clippy
               rustfmt
               rust-analyzer
+              bacon
               nixd
               nixfmt
             ];
