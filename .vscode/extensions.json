@@ -1,6 +1,7 @@
 {
   "recommendations": [
     "rust-lang.rust-analyzer",
+    "JakeBecker.elixir-ls",
     "mkhl.direnv",
     "jnoortheen.nix-ide"
   ]
