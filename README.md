@@ -2,7 +2,7 @@
 
 ## Development
 
-The Rust toolchain comes from the Nix flake, so Rust does not need to be installed.
+The Rust and Elixir toolchains come from the Nix flake, so neither needs to be installed.
 
 ```sh
 nix develop

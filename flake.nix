@@ -19,6 +19,7 @@
         system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
+          beamPackages = pkgs.beam.packages.erlang_29;
         in
         {
           default = pkgs.mkShell {
@@ -29,6 +30,8 @@
               rustfmt
               rust-analyzer
               bacon
+              beamPackages.erlang
+              beamPackages.elixir_1_20
               tack
               nixd
               nixfmt
