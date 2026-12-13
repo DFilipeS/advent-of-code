@@ -1,11 +1,11 @@
 {
   description = "Advent of Code development environment";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-
   outputs =
-    { nixpkgs, ... }:
+    { ... }@args:
     let
+      inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
+      inherit (inputs) nixpkgs;
       systems = [
         "aarch64-darwin"
         "x86_64-darwin"
@@ -29,6 +29,7 @@
               rustfmt
               rust-analyzer
               bacon
+              tack
               nixd
               nixfmt
             ];
